@@ -2,6 +2,12 @@
 
 ニュースの Storyline 可視化で、セッションの定義によって「失われる共起」と「合流・分岐」がどう変わるかを比較した研究のスライドである。
 
+**公開ページとリンク**
+
+<!-- readme-links:start -->
+- スライド：[スライド：セッションの定義の比較](https://on6848.github.io/news-storyline/)
+<!-- readme-links:end -->
+
 ![3つのセッションの定義](img/definitions.png)
 
 ## 手法
