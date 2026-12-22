@@ -5,7 +5,7 @@
 **公開ページとリンク**
 
 <!-- readme-links:start -->
-- スライド：[セッションの定義の比較（17ページ）](https://on6848.github.io/news-storyline/)
+- スライド：[セッションの定義の比較（18ページ）](https://on6848.github.io/news-storyline/)
 <!-- readme-links:end -->
 
 ![3つのセッションの定義](img/definitions.png)
